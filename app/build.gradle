@@ -7,13 +7,15 @@ android {
         release {
             keyAlias 'fdroid'
             storeFile file('.config/android/roundsync.keystore')
+            storePassword project.properties['storePassword'] ?: ''
+            keyPassword project.properties['keyPassword'] ?: ''
         }
     }
     ndkVersion project.properties['de.felixnuesse.extract.ndkVersion']
     defaultConfig {
         generatedDensities = []
         vectorDrawables.generatedDensities = []
-        applicationId 'de.felixnuesse.extract'
+        applicationId 'de.felixnuesse.extract.ab'
         minSdkVersion 23
         compileSdk 34
         targetSdkVersion 34

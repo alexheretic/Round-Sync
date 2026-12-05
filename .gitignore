@@ -73,3 +73,6 @@ debug/
 
 # exported app backup from Android studio
 **/application.backup
+
+.go-cache
+app/.config/android
