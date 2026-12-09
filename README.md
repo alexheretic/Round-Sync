@@ -12,7 +12,7 @@ Personal fork with some newer patches merged.
 
 ### AB changelog
 * Merge [Round-Sync: Handle rclone sync errors in task results](https://github.com/newhinton/Round-Sync/pull/414).
-* Update rclone to `1.76`, min go to `1.26`.
+* Update rclone to `1.76.1`, min go to `1.26`.
 * pcloud: use rclone `--multi-thread-streams 1` to work around cloud issues with default rclone settings.
 * Renamed app id, name and recolored icon to avoid clashes with upstream.
 
